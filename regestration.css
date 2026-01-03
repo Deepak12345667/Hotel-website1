@@ -1,0 +1,27 @@
+#logo{
+    height: 150px;
+    width: 200px;
+}
+
+#reg{
+    padding-top: 100px;
+    text-align: center;
+    align-items: center;
+}
+
+#reg p a{
+    text-decoration: none;
+    padding-left: 10px;
+}
+#p1{
+    font-weight: bold;
+}
+
+input{
+    margin: 10px;
+    border-left: transparent ;
+    border-right: transparent;
+    border-top: transparent;
+    border-bottom: 2px solid black;
+    color: red;
+}
